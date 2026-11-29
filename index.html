@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WANDERLORE — Cinematic adventure travel curated for the untamed frontier." />
+  <title>WANDERLORE — Cinematic Adventure Travel</title>
+
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header id="navbar" class="navbar" role="banner">
+    <nav class="container navbar-inner" aria-label="Primary navigation">
+      <a href="#hero" class="navbar-logo" data-scroll-to="#hero">WANDERLORE</a>
+
+      <ul class="navbar-links">
+        <li><a href="#destinations" class="nav-link" data-scroll-to="#destinations">Explore</a></li>
+        <li><a href="#activities" class="nav-link" data-scroll-to="#activities">Adventures</a></li>
+        <li><a href="#philosophy" class="nav-link" data-scroll-to="#philosophy">Our Story</a></li>
+      </ul>
+
+      <div class="navbar-actions">
+        <a href="#trip-planner" class="btn-nav-cta" data-scroll-to="#trip-planner">Plan Your Trip</a>
+        <button
+          type="button"
+          class="navbar-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul class="mobile-menu-links">
+        <li><a href="#destinations" class="mobile-nav-link" data-scroll-to="#destinations">Explore</a></li>
+        <li><a href="#activities" class="mobile-nav-link" data-scroll-to="#activities">Adventures</a></li>
+        <li><a href="#philosophy" class="mobile-nav-link" data-scroll-to="#philosophy">Our Story</a></li>
+        <li><a href="#trip-planner" class="btn-nav-cta mobile-nav-cta" data-scroll-to="#trip-planner">Plan Your Trip</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="hero" class="section hero" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img
+          src="assets/images/hero-mountain.png"
+          alt=""
+          class="hero-bg-img"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="hero-fog" aria-hidden="true">
+          <div class="hero-fog-layer hero-fog-layer--1"></div>
+          <div class="hero-fog-layer hero-fog-layer--2"></div>
+          <div class="hero-fog-layer hero-fog-layer--3"></div>
+          <div class="hero-fog-layer hero-fog-layer--4"></div>
+        </div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <div class="hero-light-shimmer" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title">
+          <span class="hero-line">
+            <span class="hero-word-wrap"><span class="hero-word">Beyond</span></span>
+            <span class="hero-word-wrap"><span class="hero-word">the</span></span>
+            <span class="hero-word-wrap"><span class="hero-word">ordinary.</span></span>
+          </span>
+          <span class="hero-line hero-line--accent">
+            <span class="hero-word-wrap"><span class="hero-word">Into</span></span>
+            <span class="hero-word-wrap"><span class="hero-word">the</span></span>
+            <span class="hero-word-wrap"><span class="hero-word">wild.</span></span>
+          </span>
+        </h1>
+
+        <div class="hero-actions">
+          <a href="#destinations" class="btn-primary hero-cta" data-scroll-to="#destinations">
+            <span>Discover Adventures</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-meta">
+        <div class="container hero-meta-inner">
+          <span class="hero-counter" aria-label="Slide 1 of 4">01<span class="hero-counter-sep">/</span>04</span>
+
+          <a href="#philosophy" class="hero-scroll" data-scroll-to="#philosophy" aria-label="Scroll down">
+            <span class="hero-scroll-label">Scroll</span>
+            <span class="hero-scroll-track" aria-hidden="true">
+              <span class="hero-scroll-thumb"></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section id="philosophy" class="section philosophy" aria-label="Philosophy">
+      <div class="container philosophy-grid">
+        <div class="philosophy-content">
+          <span class="philosophy-num" aria-hidden="true">01</span>
+          <span class="section-eyebrow philosophy-eyebrow">Our Philosophy</span>
+          <h2 class="philosophy-title">The world is still wild.</h2>
+          <p class="philosophy-copy">
+            Beyond crowded viewpoints and packaged itineraries lies a quieter, untamed earth.
+            WANDERLORE crafts small-footprint expeditions into high alpine passes, glacial valleys,
+            and remote coastlines—designed for travelers who seek raw stillness, earned horizons,
+            and stories that outlast the map.
+          </p>
+        </div>
+
+        <div class="philosophy-media">
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80"
+            alt="Calm alpine mountain lake surrounded by mist and forested peaks"
+            class="philosophy-img"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="philosophy-media-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="section destinations" aria-label="Destinations">
+      <div class="container">
+        <div class="destinations-header">
+          <span class="section-eyebrow">Destination Explorer</span>
+          <h2 class="destinations-title">Find your next wild.</h2>
+          <p class="destinations-subtitle">
+            Curated high-latitude, alpine, and coastal frontiers—filtered by terrain and spirit.
+          </p>
+        </div>
+
+        <div class="destinations-controls">
+          <div class="destinations-filters" role="group" aria-label="Filter destinations by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="trekking" aria-pressed="false">Trekking</button>
+            <button type="button" class="filter-btn" data-filter="camping" aria-pressed="false">Camping</button>
+            <button type="button" class="filter-btn" data-filter="climbing" aria-pressed="false">Climbing</button>
+            <button type="button" class="filter-btn" data-filter="road-trips" aria-pressed="false">Road Trips</button>
+            <button type="button" class="filter-btn" data-filter="wildlife" aria-pressed="false">Wildlife</button>
+            <button type="button" class="filter-btn" data-filter="water-adventures" aria-pressed="false">Water Adventures</button>
+          </div>
+
+          <div class="destinations-search">
+            <label class="sr-only" for="destination-search">Search destinations by name or country</label>
+            <input
+              type="search"
+              id="destination-search"
+              class="destinations-search-input"
+              placeholder="Search destination or country..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div class="destinations-grid">
+          <article
+            class="destination-card"
+            data-destination="Iceland"
+            data-country="Iceland"
+            data-categories="road-trips,camping,water-adventures"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80"
+                alt="Glacial waterfall and dark volcanic cliffs in Iceland"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Iceland</span>
+              <h3 class="destination-card-title">Iceland</h3>
+              <p class="destination-card-desc">
+                Volcanic black-sand coastlines, geothermal valleys, and glacier-fed waterfalls along the Ring Road.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Road Trips</span>
+                <span class="destination-tag">Camping</span>
+                <span class="destination-tag">Water Adventures</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="iceland"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="Patagonia"
+            data-country="Chile &amp; Argentina"
+            data-categories="trekking,climbing,camping"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80"
+                alt="Starlit granite mountain peaks in Patagonia"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Chile &amp; Argentina</span>
+              <h3 class="destination-card-title">Patagonia</h3>
+              <p class="destination-card-desc">
+                Granite spires, windswept steppe, and emerald glacial lakes at the edge of the southern Andes.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Trekking</span>
+                <span class="destination-tag">Climbing</span>
+                <span class="destination-tag">Camping</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="patagonia"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="Dolomites"
+            data-country="Italy"
+            data-categories="trekking,climbing,road-trips"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1000&q=80"
+                alt="Jagged limestone peaks in the Italian Dolomites"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Italy</span>
+              <h3 class="destination-card-title">Dolomites</h3>
+              <p class="destination-card-desc">
+                Jagged limestone towers, high alpine passes, and quiet mountain refuges glowing at dusk.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Trekking</span>
+                <span class="destination-tag">Climbing</span>
+                <span class="destination-tag">Road Trips</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="dolomites"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="Bali"
+            data-country="Indonesia"
+            data-categories="water-adventures,trekking,wildlife"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80"
+                alt="Lush tropical valley and volcanic slopes in Bali"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Indonesia</span>
+              <h3 class="destination-card-title">Bali</h3>
+              <p class="destination-card-desc">
+                Volcanic crater ridges, emerald jungle gorges, and reef-lined coves built for dawn swells.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Water Adventures</span>
+                <span class="destination-tag">Trekking</span>
+                <span class="destination-tag">Wildlife</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="bali"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="Swiss Alps"
+            data-country="Switzerland"
+            data-categories="trekking,climbing,camping"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80"
+                alt="Snow-capped alpine peaks beneath twilight skies in Switzerland"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Switzerland</span>
+              <h3 class="destination-card-title">Swiss Alps</h3>
+              <p class="destination-card-desc">
+                Snow-carved ridgelines, high-altitude glaciers, and serene starlit alpine bivouacs.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Trekking</span>
+                <span class="destination-tag">Climbing</span>
+                <span class="destination-tag">Camping</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="swiss-alps"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="New Zealand"
+            data-country="New Zealand"
+            data-categories="road-trips,water-adventures,trekking"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1000&q=80"
+                alt="Misty coastal fjord and mountains in New Zealand"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">New Zealand</span>
+              <h3 class="destination-card-title">New Zealand</h3>
+              <p class="destination-card-desc">
+                Deep coastal fjords, braided glacial rivers, and solitary southern alpine highways.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Road Trips</span>
+                <span class="destination-tag">Water Adventures</span>
+                <span class="destination-tag">Trekking</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="new-zealand"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="Morocco"
+            data-country="Morocco"
+            data-categories="road-trips,camping,wildlife"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?auto=format&fit=crop&w=1000&q=80"
+                alt="Desert dunes and warm twilight horizon in Morocco"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Morocco</span>
+              <h3 class="destination-card-title">Morocco</h3>
+              <p class="destination-card-desc">
+                High Atlas passes, ochre canyons, and silent Sahara dune camps under endless starfields.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Road Trips</span>
+                <span class="destination-tag">Camping</span>
+                <span class="destination-tag">Wildlife</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="morocco"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="destination-card"
+            data-destination="Nepal"
+            data-country="Nepal"
+            data-categories="trekking,climbing,wildlife"
+          >
+            <div class="destination-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1000&q=80"
+                alt="High Himalayan peaks rising above prayer-flagged trails in Nepal"
+                class="destination-card-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="destination-card-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="destination-card-body">
+              <span class="destination-card-country">Nepal</span>
+              <h3 class="destination-card-title">Nepal</h3>
+              <p class="destination-card-desc">
+                Himalayan amphitheaters, ancient yak trails, and lowland jungle sanctuaries.
+              </p>
+              <div class="destination-card-tags">
+                <span class="destination-tag">Trekking</span>
+                <span class="destination-tag">Climbing</span>
+                <span class="destination-tag">Wildlife</span>
+              </div>
+              <a
+                href="#featured-adventure"
+                class="btn-explore"
+                data-explore-destination="nepal"
+                data-scroll-to="#featured-adventure"
+              >
+                <span>Explore</span>
+                <span class="btn-explore-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="destinations-empty" hidden>
+          <p class="destinations-empty-text">No wild frontiers match your current filter.</p>
+          <button type="button" class="btn-reset-filters">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities" class="section activities" aria-label="Adventure Categories">
+      <div class="container">
+        <div class="activities-header">
+          <span class="section-eyebrow">Adventure Categories</span>
+          <h2 class="activities-title">Choose your terrain.</h2>
+        </div>
+
+        <div class="activities-grid">
+          <a
+            href="#destinations"
+            class="activity-card"
+            data-category="trekking"
+            data-scroll-to="#destinations"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80"
+              alt="Hikers trekking along a high mountain ridge"
+              class="activity-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="activity-card-overlay" aria-hidden="true"></div>
+            <div class="activity-card-body">
+              <h3 class="activity-card-title">Trekking</h3>
+              <span class="activity-card-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a
+            href="#destinations"
+            class="activity-card"
+            data-category="camping"
+            data-scroll-to="#destinations"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80"
+              alt="Illuminated tent pitched beneath twilight mountain peaks"
+              class="activity-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="activity-card-overlay" aria-hidden="true"></div>
+            <div class="activity-card-body">
+              <h3 class="activity-card-title">Camping</h3>
+              <span class="activity-card-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a
+            href="#destinations"
+            class="activity-card"
+            data-category="climbing"
+            data-scroll-to="#destinations"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=900&q=80"
+              alt="Climber ascending a steep granite cliff face"
+              class="activity-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="activity-card-overlay" aria-hidden="true"></div>
+            <div class="activity-card-body">
+              <h3 class="activity-card-title">Climbing</h3>
+              <span class="activity-card-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a
+            href="#destinations"
+            class="activity-card"
+            data-category="road-trips"
+            data-scroll-to="#destinations"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80"
+              alt="Winding open highway stretching across desert canyons"
+              class="activity-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="activity-card-overlay" aria-hidden="true"></div>
+            <div class="activity-card-body">
+              <h3 class="activity-card-title">Road Trips</h3>
+              <span class="activity-card-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a
+            href="#destinations"
+            class="activity-card"
+            data-category="wildlife"
+            data-scroll-to="#destinations"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=80"
+              alt="Wild animals crossing misty savanna grasslands at dawn"
+              class="activity-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="activity-card-overlay" aria-hidden="true"></div>
+            <div class="activity-card-body">
+              <h3 class="activity-card-title">Wildlife</h3>
+              <span class="activity-card-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a
+            href="#destinations"
+            class="activity-card"
+            data-category="water-adventures"
+            data-scroll-to="#destinations"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80"
+              alt="Kayaker gliding through deep fjord waters"
+              class="activity-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="activity-card-overlay" aria-hidden="true"></div>
+            <div class="activity-card-body">
+              <h3 class="activity-card-title">Water Adventures</h3>
+              <span class="activity-card-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Adventure / Destination Detail Experience -->
+    <section id="featured-adventure" class="section featured-adventure" aria-label="Destination Detail Experience">
+      <div class="detail-hero">
+        <div class="detail-hero-bg" aria-hidden="true">
+          <img
+            id="detail-hero-img"
+            src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1600&q=80"
+            alt=""
+            class="detail-hero-img"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="detail-hero-overlay"></div>
+        </div>
+
+        <div class="container detail-hero-content">
+          <a href="#destinations" class="btn-back" data-scroll-to="#destinations">
+            <span aria-hidden="true">&larr;</span>
+            <span>Back to Destinations</span>
+          </a>
+
+          <span id="detail-country" class="detail-country">Iceland</span>
+          <h2 id="detail-title" class="detail-title">Iceland</h2>
+          <p id="detail-subtitle" class="detail-subtitle">
+            Volcanic black-sand coastlines, geothermal valleys, and glacier-fed waterfalls along the Ring Road.
+          </p>
+        </div>
+      </div>
+
+      <div class="container detail-body">
+        <div class="detail-main-grid">
+          <div class="detail-overview-block">
+            <span class="section-eyebrow">Expedition Dossier</span>
+            <h3 class="detail-section-heading">Overview</h3>
+            <p id="detail-overview" class="detail-overview-text"></p>
+
+            <div class="detail-specs">
+              <div class="detail-spec-card">
+                <span class="detail-spec-label">Best Time to Visit</span>
+                <span id="detail-best-time" class="detail-spec-value"></span>
+              </div>
+              <div class="detail-spec-card">
+                <span class="detail-spec-label">Difficulty Level</span>
+                <span id="detail-difficulty" class="detail-spec-value"></span>
+              </div>
+              <div class="detail-spec-card">
+                <span class="detail-spec-label">Duration</span>
+                <span id="detail-duration" class="detail-spec-value"></span>
+              </div>
+              <div class="detail-spec-card">
+                <span class="detail-spec-label">Adventure Activities</span>
+                <span id="detail-activities" class="detail-spec-value"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-itinerary-block">
+            <span class="section-eyebrow">Sample Route</span>
+            <h3 class="detail-section-heading">Day-by-Day Itinerary</h3>
+            <ol id="detail-itinerary" class="detail-itinerary-list"></ol>
+          </div>
+        </div>
+
+        <div class="detail-gallery-block">
+          <div class="detail-gallery-header">
+            <span class="section-eyebrow">Visual Field Notes</span>
+            <h3 class="detail-section-heading">Gallery</h3>
+          </div>
+          <div id="detail-gallery" class="detail-gallery-grid"></div>
+        </div>
+
+        <div class="detail-cta-bar">
+          <div class="detail-cta-copy">
+            <span class="section-eyebrow">Ready to Depart</span>
+            <h3 id="detail-cta-title" class="detail-cta-heading">Craft your Iceland expedition.</h3>
+          </div>
+          <div class="detail-cta-actions">
+            <a href="#destinations" class="btn-secondary" data-scroll-to="#destinations">Back to Destinations</a>
+            <a
+              href="#trip-planner"
+              id="detail-plan-btn"
+              class="btn-primary"
+              data-scroll-to="#trip-planner"
+            >
+              <span>Plan This Adventure</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trip Planner -->
+    <section id="trip-planner" class="section trip-planner" aria-label="Trip Planner">
+      <div class="container">
+        <div class="planner-header">
+          <span class="section-eyebrow">Expedition Planner</span>
+          <h2 class="planner-title">Design your journey.</h2>
+          <p class="planner-subtitle">
+            Tailor dates, pace, and terrain—generate a custom day-by-day expedition plan ready for the trail.
+          </p>
+        </div>
+
+        <div class="planner-layout">
+          <form id="trip-planner-form" class="planner-form-card" novalidate>
+            <div class="planner-destination-banner">
+              <div>
+                <span class="planner-field-label">Selected Destination</span>
+                <div class="planner-selected-dest">
+                  <strong id="planner-destination-name">Patagonia</strong>
+                  <span id="planner-destination-country" class="planner-dest-country">Chile &amp; Argentina</span>
+                </div>
+              </div>
+              <div class="planner-dest-switch">
+                <label class="sr-only" for="planner-destination-select">Change destination</label>
+                <select id="planner-destination-select" class="planner-select planner-select--compact">
+                  <option value="iceland">Iceland</option>
+                  <option value="patagonia" selected>Patagonia</option>
+                  <option value="dolomites">Dolomites</option>
+                  <option value="bali">Bali</option>
+                  <option value="swiss-alps">Swiss Alps</option>
+                  <option value="new-zealand">New Zealand</option>
+                  <option value="morocco">Morocco</option>
+                  <option value="nepal">Nepal</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="planner-row">
+              <div class="planner-field">
+                <label class="planner-field-label" for="planner-start-date">Start Date</label>
+                <input type="date" id="planner-start-date" name="startDate" class="planner-input" required />
+              </div>
+              <div class="planner-field">
+                <label class="planner-field-label" for="planner-end-date">End Date</label>
+                <input type="date" id="planner-end-date" name="endDate" class="planner-input" required />
+              </div>
+            </div>
+
+            <div class="planner-field">
+              <label class="planner-field-label" for="planner-travelers">Number of Travelers</label>
+              <select id="planner-travelers" name="travelers" class="planner-select" required>
+                <option value="1">1 Traveler (Solo)</option>
+                <option value="2" selected>2 Travelers</option>
+                <option value="3">3 Travelers</option>
+                <option value="4">4 Travelers</option>
+                <option value="6">5–6 Travelers (Small Group)</option>
+                <option value="8">7–8 Travelers (Expedition Group)</option>
+              </select>
+            </div>
+
+            <div class="planner-field">
+              <span class="planner-field-label">Budget Tier</span>
+              <div class="planner-pills" role="radiogroup" aria-label="Budget Tier">
+                <label class="planner-pill">
+                  <input type="radio" name="budget" value="Budget" />
+                  <span>Budget</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="budget" value="Mid-range" checked />
+                  <span>Mid-range</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="budget" value="Luxury" />
+                  <span>Luxury</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="planner-field">
+              <span class="planner-field-label">Adventure Type</span>
+              <div class="planner-pills" role="radiogroup" aria-label="Adventure Type">
+                <label class="planner-pill">
+                  <input type="radio" name="adventureType" value="Trekking" checked />
+                  <span>Trekking</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="adventureType" value="Camping" />
+                  <span>Camping</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="adventureType" value="Wildlife" />
+                  <span>Wildlife</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="adventureType" value="Climbing" />
+                  <span>Climbing</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="adventureType" value="Road Trip" />
+                  <span>Road Trip</span>
+                </label>
+                <label class="planner-pill">
+                  <input type="radio" name="adventureType" value="Water Adventures" />
+                  <span>Water Adventures</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="planner-field">
+              <label class="planner-field-label" for="planner-requests">Special Requests</label>
+              <textarea
+                id="planner-requests"
+                name="requests"
+                rows="3"
+                class="planner-textarea"
+                placeholder="Dietary notes, summit goals, pace preferences, photography stops..."
+              ></textarea>
+            </div>
+
+            <div id="planner-error" class="planner-error" role="alert" hidden></div>
+
+            <div class="planner-form-actions">
+              <button type="submit" id="planner-submit-btn" class="btn-primary">
+                <span>Generate My Adventure</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" id="planner-reset-btn" class="btn-secondary">Reset</button>
+            </div>
+          </form>
+
+          <aside id="planner-summary" class="planner-summary-card" aria-label="Trip Summary">
+            <div id="planner-summary-empty" class="planner-summary-empty">
+              <span class="section-eyebrow">Live Dossier</span>
+              <h3 class="planner-summary-placeholder-title">Your expedition awaits.</h3>
+              <p class="planner-summary-placeholder-copy">
+                Select your travel dates, group size, budget, and preferred terrain, then click
+                <strong>Generate My Adventure</strong> to build your personalized day-by-day route.
+              </p>
+            </div>
+
+            <div id="planner-summary-content" class="planner-summary-content" hidden>
+              <div class="summary-top">
+                <div>
+                  <span class="section-eyebrow">Custom Expedition Summary</span>
+                  <h3 id="summary-destination" class="summary-title">Patagonia</h3>
+                </div>
+                <span id="summary-duration-badge" class="summary-badge">5 Days</span>
+              </div>
+
+              <div class="summary-meta-grid">
+                <div class="summary-meta-item">
+                  <span class="summary-meta-label">Travel Dates</span>
+                  <span id="summary-dates" class="summary-meta-value"></span>
+                </div>
+                <div class="summary-meta-item">
+                  <span class="summary-meta-label">Travelers</span>
+                  <span id="summary-travelers" class="summary-meta-value"></span>
+                </div>
+                <div class="summary-meta-item">
+                  <span class="summary-meta-label">Budget Tier</span>
+                  <span id="summary-budget" class="summary-meta-value"></span>
+                </div>
+                <div class="summary-meta-item">
+                  <span class="summary-meta-label">Adventure</span>
+                  <span id="summary-adventure" class="summary-meta-value"></span>
+                </div>
+              </div>
+
+              <div id="summary-requests-wrap" class="summary-requests" hidden>
+                <span class="summary-meta-label">Special Requests</span>
+                <p id="summary-requests" class="summary-requests-text"></p>
+              </div>
+
+              <div class="summary-itinerary-wrap">
+                <h4 class="summary-itinerary-heading">Day-by-Day Itinerary</h4>
+                <ol id="summary-itinerary" class="summary-itinerary-list"></ol>
+              </div>
+
+              <div class="planner-summary-actions">
+                <button type="button" id="summary-edit-btn" class="btn-secondary">Edit Plan</button>
+                <button type="button" id="summary-regenerate-btn" class="btn-secondary">Regenerate</button>
+                <button type="button" id="summary-print-btn" class="btn-primary">
+                  <span>Print Summary</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Inquiry -->
+    <section id="why-us" class="section why-us" aria-label="Contact and Inquiry">
+      <div class="container inquiry-layout">
+        <div class="inquiry-info">
+          <span class="section-eyebrow">Private Expeditions</span>
+          <h2 class="inquiry-title">Speak with an expedition curator.</h2>
+          <p class="inquiry-copy">
+            Have a remote summit, custom route, or private group departure in mind? Share your
+            vision below and prepare your expedition brief.
+          </p>
+
+          <ul class="inquiry-highlights">
+            <li class="inquiry-highlight-item">
+              <span class="inquiry-highlight-dot" aria-hidden="true"></span>
+              <span>Small-footprint groups &amp; private departures</span>
+            </li>
+            <li class="inquiry-highlight-item">
+              <span class="inquiry-highlight-dot" aria-hidden="true"></span>
+              <span>Certified local mountain &amp; wilderness guides</span>
+            </li>
+            <li class="inquiry-highlight-item">
+              <span class="inquiry-highlight-dot" aria-hidden="true"></span>
+              <span>Tailored gear, permits &amp; backcountry logistics</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="inquiry-form-card">
+          <form id="inquiry-form" class="inquiry-form" novalidate>
+            <div class="planner-row">
+              <div class="planner-field">
+                <label class="planner-field-label" for="inquiry-name">Full Name</label>
+                <input
+                  type="text"
+                  id="inquiry-name"
+                  name="name"
+                  class="planner-input"
+                  placeholder="Elena Vance"
+                  required
+                />
+              </div>
+
+              <div class="planner-field">
+                <label class="planner-field-label" for="inquiry-email">Email Address</label>
+                <input
+                  type="email"
+                  id="inquiry-email"
+                  name="email"
+                  class="planner-input"
+                  placeholder="elena@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="planner-field">
+              <label class="planner-field-label" for="inquiry-destination">Destination of Interest</label>
+              <select id="inquiry-destination" name="destination" class="planner-select" required>
+                <option value="Iceland">Iceland</option>
+                <option value="Patagonia">Patagonia</option>
+                <option value="Dolomites">Dolomites</option>
+                <option value="Bali">Bali</option>
+                <option value="Swiss Alps">Swiss Alps</option>
+                <option value="New Zealand">New Zealand</option>
+                <option value="Morocco">Morocco</option>
+                <option value="Nepal">Nepal</option>
+                <option value="Custom Frontier">Other / Custom Frontier</option>
+              </select>
+            </div>
+
+            <div class="planner-field">
+              <label class="planner-field-label" for="inquiry-message">Message</label>
+              <textarea
+                id="inquiry-message"
+                name="message"
+                rows="4"
+                class="planner-textarea"
+                placeholder="Tell us about your preferred season, group size, or terrain goals..."
+                required
+              ></textarea>
+            </div>
+
+            <div id="inquiry-error" class="planner-error" role="alert" hidden></div>
+
+            <button type="submit" class="btn-primary inquiry-submit-btn">
+              <span>Send Inquiry</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </form>
+
+          <div id="inquiry-success" class="inquiry-success" hidden>
+            <span class="section-eyebrow">Inquiry Recorded</span>
+            <h3 class="inquiry-success-title">We’ve captured your expedition note.</h3>
+            <p id="inquiry-success-text" class="inquiry-success-text"></p>
+            <button type="button" id="inquiry-reset-btn" class="btn-secondary">Send Another Inquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="cta" class="section cta" aria-label="Call to Action">
+      <div class="cta-bg" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1800&q=80"
+          alt=""
+          class="cta-bg-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="cta-overlay"></div>
+      </div>
+
+      <div class="container cta-content">
+        <span class="section-eyebrow">The Horizon Awaits</span>
+        <h2 class="cta-title">Your next adventure starts here.</h2>
+        <p class="cta-copy">
+          Leave the ordinary map behind. Step into high alpine passes, silent fjords, and wild
+          frontiers built for those who still wonder.
+        </p>
+        <a href="#trip-planner" class="btn-primary cta-btn" data-scroll-to="#trip-planner">
+          <span>Plan Your Adventure</span>
+          <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="navbar-logo footer-logo" data-scroll-to="#hero">WANDERLORE</a>
+          <p class="footer-desc">
+            Cinematic adventure travel curated for the untamed frontier. Small-footprint journeys
+            across the world’s wildest landscapes.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <span class="footer-heading">Explore</span>
+          <ul class="footer-links">
+            <li><a href="#philosophy" class="footer-link" data-scroll-to="#philosophy">Our Story</a></li>
+            <li><a href="#activities" class="footer-link" data-scroll-to="#activities">Adventures</a></li>
+            <li><a href="#destinations" class="footer-link" data-scroll-to="#destinations">Destinations</a></li>
+            <li><a href="#trip-planner" class="footer-link" data-scroll-to="#trip-planner">Trip Planner</a></li>
+            <li><a href="#why-us" class="footer-link" data-scroll-to="#why-us">Inquire</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-social">
+          <span class="footer-heading">Connect</span>
+          <ul class="footer-links">
+            <li>
+              <a
+                href="https://instagram.com"
+                class="footer-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Instagram</a>
+            </li>
+            <li>
+              <a
+                href="https://youtube.com"
+                class="footer-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >YouTube</a>
+            </li>
+            <li>
+              <a
+                href="https://x.com"
+                class="footer-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >X / Journal</a>
+            </li>
+          </ul>
+
+          <a href="#hero" class="btn-back-top" data-scroll-to="#hero" aria-label="Back to top">
+            <span>Back to Top</span>
+            <span aria-hidden="true">&uarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footer-year">2026</span> WANDERLORE. All rights reserved.</p>
+        <p class="footer-tagline">Crafted for the untamed frontier.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vendor Scripts: GSAP, ScrollTrigger & Lenis -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <!-- Application Script -->
+  <script src="app.js" defer></script>
+</body>
+</html>
